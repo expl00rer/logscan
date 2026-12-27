@@ -9,4 +9,4 @@ def send_message(token, chat_id, text):
     if resp.ok and resp.json().get("ok") is True:
         return True
     else:
-        return 1
+        return False
